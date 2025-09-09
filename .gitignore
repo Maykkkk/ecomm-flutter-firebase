@@ -1,0 +1,22 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# Android related
+android/.gradle/
+android/captures/git reset
+android/app/build/
+android/gradle/wrapper/gradle-wrapper.jar
+
+# Misc
+.idea/
+.vscode/
+*.iml
+
+# Firebase configs (if not public)
+firebase/

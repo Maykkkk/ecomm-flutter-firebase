@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "634078105442",
+    "project_id": "backend-testing-f9a60",
+    "storage_bucket": "backend-testing-f9a60.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634078105442:android:6331c17345d0bb24e5e63b",
+        "android_client_info": {
+          "package_name": "com.mycompany.backendservicesmayank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3I9LU1zRXS7h3GiETLVEFb97HQJiSvwQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
